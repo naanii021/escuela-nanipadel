@@ -155,6 +155,7 @@ function Login() {
       saveSession(data.token, data.user);
 
       if (returnPath) navigate(returnPath, { replace: true });
+      else if (esRegistro) navigate("/bienvenida", { replace: true });
       else if (STAFF_ROLES.includes(String(data.user.rol || "").toLowerCase())) navigate("/panel", { replace: true });
       else navigate("/", { replace: true });
     } catch {

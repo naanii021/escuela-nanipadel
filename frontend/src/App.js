@@ -11,6 +11,7 @@ import Tienda from "./pages/Tienda";
 import Galeria from "./pages/Galeria";
 import EstadoPista from "./pages/EstadoPista";
 import Login from "./pages/Login";
+import Bienvenida from "./pages/Bienvenida";
 import PanelProfesor from "./pages/PanelProfesor";
 import Perfil from "./pages/Perfil";
 import Avisos from "./pages/Avisos";
@@ -35,6 +36,7 @@ function App() {
         <Route path="/estado-pista" element={<EstadoPista />} />
         <Route path="/avisos" element={<Avisos />} />
         <Route path="/login" element={<Login />} />
+        <Route path="/bienvenida" element={<Bienvenida />} />
         <Route path="/aviso-legal" element={<Legal tipo="aviso-legal" />} />
         <Route path="/privacidad" element={<Legal tipo="privacidad" />} />
         <Route path="/cookies" element={<Legal tipo="cookies" />} />

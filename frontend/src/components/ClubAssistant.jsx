@@ -185,7 +185,7 @@ function buildCommandResponse(command, role) {
 export default function ClubAssistant() {
   // En Reservar pista y en Login el botón flotante tapaba el cuadrante o el botón principal en el móvil; ahí la barra inferior ya tiene Contacto.
   const ruta = useLocation().pathname;
-  const enReservas = ruta.startsWith("/reservas") || ruta.startsWith("/login");
+  const enReservas = ruta.startsWith("/reservas") || ruta.startsWith("/login") || ruta.startsWith("/bienvenida");
   const navigate = useNavigate();
   const [open, setOpen] = useState(false);
   const [loading, setLoading] = useState(false);
